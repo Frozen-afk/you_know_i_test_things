@@ -1,0 +1,9 @@
+PLACEHOLDER FOLDER
+------------------
+Copy the three Kaggle files here (or edit the PATH constants at the top of elf_solver.py):
+
+    puzzles.csv             <- 1,000 scored puzzles
+    practice_puzzles.csv    <- 200 practice puzzles (has family / design_tier / lower_bound)
+    sample_submission.csv   <- valid baseline programs (merged in by --init)
+
+On Kaggle the files live in /kaggle/input/santa-2026/
